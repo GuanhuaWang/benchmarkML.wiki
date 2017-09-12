@@ -8,5 +8,11 @@ simply running
 
 It shows we are using GPU named NVIDIA Corporation GK104GL [GRID K520] (rev a1).
 
+Get all the updates
+`sudo apt-get update`
+
+
+
+
 
 
