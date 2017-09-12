@@ -1,5 +1,4 @@
 
+# Single Node Ubuntu GPU installation
 
-#Single Node Ubuntu GPU installation
-
-##install cuda 8
+## install cuda 8
