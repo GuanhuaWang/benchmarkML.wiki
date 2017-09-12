@@ -17,9 +17,16 @@ Install gcc
 `sudo apt install gcc`
 
 Find the corresponding CUDA lib.
-***
+
 https://developer.nvidia.com/cuda-downloads
-***
+
+And then find the ubuntu 16.04 cuda8
+
+https://developer.nvidia.com/compute/cuda/8.0/Prod2/local_installers/cuda_8.0.61_375.26_linux-run
+
+After that
+
+`sudo sh cuda_8.0.61_375.26_linux.run`
 
 
 
