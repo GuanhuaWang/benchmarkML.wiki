@@ -1,4 +1,12 @@
-
 # Single Node Ubuntu GPU installation
+I use g2.2xlarge instance on AWS.
 
-## install cuda 8
+## Install CUDA 8
+simply running
+
+`lspci | grep -i nvidia`
+
+It shows we are using GPU named NVIDIA Corporation GK104GL [GRID K520] (rev a1).
+
+
+
