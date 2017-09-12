@@ -16,6 +16,11 @@ Install gcc
 
 `sudo apt install gcc`
 
+Find the corresponding CUDA lib.
+***
+https://developer.nvidia.com/cuda-downloads
+***
+
 
 
 
