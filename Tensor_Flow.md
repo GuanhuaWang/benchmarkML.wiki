@@ -29,7 +29,11 @@ After that
 `sudo sh cuda_8.0.61_375.26_linux.run`
 
 
+## Use Tensorflow Estimator
 
+Make sure you upgrade TF from 1.2.0 to 1.3.0
+
+`pip install --upgrade tensorflow==1.3.0`
 
 
 
