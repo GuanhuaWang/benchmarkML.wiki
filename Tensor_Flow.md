@@ -35,7 +35,13 @@ Make sure you upgrade TF from 1.2.0 to 1.3.0
 
 `pip install --upgrade tensorflow==1.3.0`
 
+## Python overhead for GEMM
 
+GEneral Matrix to Matrix Multiplication is important in deep learning
+
+### Python Matrix Multiplication shifting (NumPy)
+
+To do efficient numerical computing in Python, we typically use libraries like NumPy that do expensive operations such as matrix multiplication outside Python, using highly efficient code implemented in another language. Unfortunately, there can still be a lot of overhead from switching back to Python every operation. This overhead is especially bad if you want to run computations on GPUs or in a distributed manner, where there can be a high cost to transferring data
 
 
 
